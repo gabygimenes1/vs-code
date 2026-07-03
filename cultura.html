@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #8B4513, #D2691E, #F4A460);
+            color:#fff;
+        }
+
+        header{
+            background: rgba(0,0,0,0.5);
+            text-align:center;
+            padding:30px;
+        }
+
+        nav{
+            background:#5C3317;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        section{
+            max-width:900px;
+            margin:40px auto;
+            background:rgba(255,255,255,0.15);
+            padding:30px;
+            border-radius:15px;
+        }
+
+        h2{
+            margin-bottom:15px;
+        }
+
+        img{
+            width:100%;
+            border-radius:10px;
+            margin:20px 0;
+        }
+
+        button{
+            background:#FFD700;
+            color:black;
+            border:none;
+            padding:12px 20px;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#FFC107;
+        }
+
+        footer{
+            background:#5C3317;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌎 Cultura</h1>
+    <p>Conheça a riqueza das culturas ao redor do mundo.</p>
+</header>
+
+<nav>
+    <a href="#historia">História</a>
+    <a href="#tradicoes">Tradições</a>
+    <a href="#arte">Arte</a>
+</nav>
+
+<section id="historia">
+    <h2>História</h2>
+    <p>
+        A cultura representa os costumes, as crenças, a língua, a música,
+        a culinária e as tradições de um povo. Ela é transmitida de geração
+        em geração e ajuda a preservar a identidade de cada sociedade.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1516302350523-f1a6f24d7d6f?auto=format&fit=crop&w=1000&q=80" alt="Cultura">
+
+</section>
+
+<section id="tradicoes">
+    <h2>Tradições</h2>
+    <p>
+        Cada país possui festas típicas, danças, roupas e comidas que fazem
+        parte de sua cultura. Essas tradições aproximam as pessoas e mantêm
+        viva a história de seus antepassados.
+    </p>
+</section>
+
+<section id="arte">
+    <h2>Arte e Expressão</h2>
+    <p>
+        A arte é uma das maiores formas de expressão cultural. Pintura,
+        música, teatro, literatura e dança revelam a criatividade e os
+        valores de diferentes povos.
+    </p>
+
+    <button onclick="mostrarMensagem()">Saiba Mais</button>
+</section>
+
+<footer>
+    <p>© 2026 - Página sobre Cultura</p>
+</footer>
+
+<script>
+function mostrarMensagem(){
+    alert("A cultura é um patrimônio que conecta pessoas, histórias e tradições.");
+}
+</script>
+
+</body>
+</html>
